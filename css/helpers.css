@@ -1,0 +1,9 @@
+.flex {
+   display: flex;
+}
+
+.visually-hidden,
+.hidden,
+.sr-only {
+   display: none;
+}

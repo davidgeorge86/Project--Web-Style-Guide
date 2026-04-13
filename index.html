@@ -1,0 +1,303 @@
+<!doctype html>
+<html lang="en">
+
+	<head>
+		<meta charset="UTF-8">
+		<meta name="viewport" content="width=device-width, initial-scale=1.0">
+		<title>Web Style Guide by David Beastall | Code Cademy | Front-end Engineer</title>
+		<link rel="stylesheet" href="css/style.css" type="text/css">
+		<link rel="preconnect" href="https://fonts.googleapis.com">
+		<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+		<link	href="https://fonts.googleapis.com/css2?family=Roboto+Condensed:ital,wght@0,100..900;1,100..900&family=Roboto:ital,wght@0,100..900;1,100..900&display=swap"
+			rel="stylesheet">
+		<link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/animate.css/4.1.1/animate.min.css" />
+		<link	href="https://fonts.googleapis.com/css2?family=Orbitron:wght@400..900&display=swap" rel="stylesheet">
+		<link href="https://fonts.googleapis.com/css2?family=Italianno&display=swap" rel="stylesheet">
+	</head>
+
+	<body class="page">
+		<header class="header flex" id="start">
+			<nav class="navbar container">
+				<h2 class="visually-hidden">Design Elements:</h2>
+				<ul class="nav-menu">
+					<li class="nav-item"><a href="#swatches">Swatches</a></li>
+					<li class="nav-item"><a href="#fonts">Fonts</a></li>
+					<li class="nav-item"><a href="#typography">Typography</a></li>
+					<li class="nav-item"><a href="#components">Components</a></li>
+				</ul>
+				<span class="site-logo"><a href="#start" title="Website Style Guide">Web Style Guide</a></span>
+				<a href="#start" class="back-to-top" id="backToTop" title="Return to top of the page"><i class="fa-solid fa-chevron-up"></i></a>
+			</nav>
+		</header>
+
+		<main class="main">
+			<div class="container">
+				
+				<h1 class="visually-hidden">Web Style Guide</h1>
+				
+				<section class="intro">
+					<h2>Introduction</h2>
+					<p>
+						This project was produced as part of the <a href="https://www.codecademy.com/career-journey/front-end-engineer"><em>front-end engineer</em></a> course
+						curriculum from <a href="https://www.codecademy.com/">Code Cademy</a> and is intended to demonstrate the ability to compile design elements into
+						a comprehensive style guide or <em>style system</em> for team members to use.
+					</p>
+				</section>
+
+				<section class="template-section swatches" id="swatches">
+					<h3 class="h2">Colour Swatches</h3>
+					<p>
+						Changing the base colour will dynamically and automatically update the shades and
+						tints based on the technique by Theo Soti allowing for the use and compilation of smart palettes.
+					</p>
+
+					<div class="palette">
+
+						<ul class="swatch-group">
+
+							<li class="color-item">
+								<div class="swatch swatch-turquoise"></div>
+								<ul class="swatch-info">
+									<li class="color-title">Turquoise</li>
+									<li class="color-purpose">Usage: Brand</li>
+									<li class="color hsl-color" id=""><button onClick="copyColor()">hsl(185, 82%, 49%) <i class="fa-solid fa-copy"></i></button></li>
+									<li class="color hex-color" id="colorValueHex"><button onClick="copyColor()">#15D2E4 <i class="fa-solid fa-copy"></i></button></li>
+								</ul>
+							</li>
+
+							<li class="color-item">
+								<div class="swatch turquoise-dark"></div>
+								<ul class="swatch-info">
+									<li class="color-title">Turquoise Dark (-8%)</li>
+									<li class="color-purpose">Usage: Shade focus</li>
+									<li class="color hsl-color" id=""><button onClick="copyColor()">hsl(185, 100%, 40%) <i class="fa-solid fa-copy"></i></button></li>
+									<li class="color hex-color" id="colorValueHex"><button onClick="copyColor()">#00B8CA <i class="fa-solid fa-copy"></i></button></li>
+								</ul>
+							</li>
+
+							<li class="color-item">
+								<div class="swatch turquoise-light"></div>
+								<ul class="swatch-info">
+									<li class="color-title">Turquoise Light (+8%)</li>
+									<li class="color-purpose">Usage: Tint highlight</li>
+									<li class="color hsl-color"><button onClick="copyColor()">hsl(186, 100%, 64%) <i class="fa-solid fa-copy"></i></button></li>
+									<li class="color hex-color"><button onClick="copyColor()">#48edff <i class="fa-solid fa-copy"></i></button></li>
+								</ul>
+							</li>
+
+							<li class="color-item">
+								<div class="swatch teal"></div>
+								<ul class="swatch-info">
+									<li class="color-title">Teal</li>
+									<li class="color-purpose">Usage: background</li>
+									<li class="color hsl-color"><button onClick="copyColor()">hsl(191, 100%, 16%) <i class="fa-solid fa-copy"></i></button></li>
+									<li class="color hex-color"><button onClick="copyColor()">#004352 <i class="fa-solid fa-copy"></i></button></li>
+								</ul>
+							</li>
+
+						</ul>
+
+						<ul class="swatch-group">
+
+							<li class="color-item">
+								<div class="swatch light-grey"></div>
+								<ul class="swatch-info">
+									<li class="color-title">Light Grey</li>
+									<li class="color-purpose">Usage: Text</li>
+									<li class="color hsl-color"><button onClick="copyColor()">hsl(230, 25%, 90%) <i class="fa-solid fa-copy"></i></button></li>
+									<li class="color hex-color"><button onClick="copyColor()">#DFE1EC <i class="fa-solid fa-copy"></i></button></li>
+								</ul>
+							</li>
+
+							<li class="color-item">
+								<div class="swatch medium-grey"></div>
+								<ul class="swatch-info">
+									<li class=color-title>Medium Grey</li>
+									<li class="color-purpose">Usage: Text</li>
+									<li class="color hsl-color"><button onClick="copyColor()">hsl(230, 25%, 90%) <i class="fa-solid fa-copy"></i></button></li>
+									<li class="color hex-color"><button onClick="copyColor()">#727272 <i class="fa-solid fa-copy"></i></button></li>
+								</ul>
+							</li>
+
+							<li class="color-item">
+								<div class="swatch dark-grey"></div>
+								<ul class="swatch-info">
+									<li class="color-title">Dark Grey</li>
+									<li class="color-purpose">Usage: Text</li>
+									<li class="color hsl-color"><button onClick="copyColor()">hsl(230, 25%, 90%) <i class="fa-solid fa-copy"></i></button></li>
+									<li class="color hex-color"><button onClick="copyColor()">#3F3F3F <i class="fa-solid fa-copy"></i></button></li>
+								</ul>
+							</li>
+
+							<li class="color-item">
+								<div class="swatch slate"></div>
+								<ul class="swatch-info">
+									<li class=color-title>Slate</li>
+									<li class="color-purpose">Usage: background</li>
+									<li class="color hsl-color"><button onClick="copyColor()">hsl(230, 25%, 90%) <i class="fa-solid fa-copy"></i></button></li>
+									<li class="color hex-color"><button onClick="copyColor()">#313F49 <i class="fa-solid fa-copy"></i></button></li>
+								</ul>
+							</li>
+
+						</ul>
+
+						<ul class="swatch-group last">
+
+							<li class="color-item item-orange">
+								<div class="swatch orange"></div>
+								<ul class="swatch-info">
+									<li class=color-title>Orange</li>
+									<li class="color-purpose">Usage: Hover/Accent</li>
+									<li class="color hsl-color"><button onClick="copyColor()">hsl(39, 100%, 50%) <i class="fa-solid fa-copy"></i></button></li>
+									<li class="color hex-color"><button onClick="copyColor()">#FFA600 <i class="fa-solid fa-copy"></i></button></li>
+								</ul>
+							</li>
+
+						</ul>
+
+					</div>
+
+				</section>
+
+				<section class="template-section fonts" id="fonts">
+					<h3 class="h2">Font Stack</h3>
+					<ul class="font-stack type-group">
+						<li>
+							<div class="label">Orbitron (400):</div>
+							<p class="font sample orbitron">Ad astra per aspera</p>
+						</li>
+						<li>
+							<span class="label">Roboto (400):</span> 
+							<p class="font sample roboto roboto-400">Ad astra per aspera</p>
+						</li>
+						<li>
+							<span class="label">Roboto (200):</span>
+							<p class="font sample roboto roboto-200">Ad astra per aspera</p>
+						</li>
+						<li>
+							<span class="label">Roboto Condensed (400):</span>
+							<p class="font sample roboto-condensed">Ad astra per aspera</p>
+						</li>
+						<li>
+							<span class="label">Italianno (400):</span>
+							<p class="font sample italianno">Ad astra per aspera</p>
+						</li>
+					</ul>
+				</section>
+
+				<section class="template-section typography" id="typography">
+					
+					<h3 class="h2">Typography</h3>
+
+					<ul class="type-group">
+						<li>
+							<div class="label">H1: (48px, regular)</div>
+							<div class="sample h1">Primary heading</div>
+						</li>
+						<li>
+							<div class="label">H2: (28px, regular)</div>
+							<div class="sample h2">Secondary heading</div>
+						</li>
+						<li>
+							<div class="label">H3: (22px, regular)</div>
+							<div class="sample h3">Tertiary sub-heading</div>
+						</li>
+						<li>
+							<div class="label">H4: (16px, regular)</div>
+							<div class="sample h4">Quarternary sub-heading</div>
+						</li>
+						<li>
+							<div class="label">H5: (16px, bold)</div>
+							<div class="sample h5">Quaternary sub-heading</div>
+						</li>
+					</ul>
+
+					<ul class="type-group">
+						<li>
+							<span class="label">Blockquote (right aligned): </span>
+							<blockquote class="sample blockquote">
+								"The cosmos is within us. We are made of star-stuff. We are a way for the universe to know itself,"
+							</blockquote>
+						</li>
+						<li>
+							<span class="label">Paragraph (16px, regular): </span>
+							<p class="sample paragraph">
+								Lorem ipsum dolor sit amet, consectetur adipiscing elit. Integer elementum
+								porttitor mi non luctus. Praesent venenatis non lorem molestie pretium. Integer
+								in luctus lorem. Nulla eu risus tincidunt ex pretium luctus. Donec eu nisl
+								congue, aliquam mauris sed, vestibulum augue. Etiam malesuada dolor in semper
+								interdum. Vivamus sed vulputate erat, in viverra quam.
+							</p>
+						</li>
+						<li>
+							<span class="label">Bold text (400)</span>
+							<strong class="sample">Lorem ipsum dolor sit amet, consectetur adipiscing elit. Integer elementum
+								porttitor mi non luctus.</strong></li>
+						<li>
+							<span class="label">Italic text (400)</span>
+							<em class="sample">Lorem ipsum dolor sit amet, consectetur adipiscing elit. Integer elementum
+								porttitor mi non luctus.</em>
+						</li>
+					</ul>
+				</section>
+
+				<section class="template-section components" id="components">
+					<h3 class="h2">Components</h3>
+					<ul class="btn-group">
+						<li>
+							<span class="label">Primary anchor button:</span>
+							<a href="#" title="Standard button" class="btn">Sign Up</a>
+						</li>
+						<li>
+							<span class="label">Button form component:</span>
+							<button class="btn">Submit</button>
+						</li>
+						<li>
+							<span class="label">Large button:</span>
+							<a href="#" class="btn btn-lg"><i class="fas fa-shopping-cart"></i> Checkout</a>
+						</li>
+						<li class="parallel-arrow-btns flex">
+							<span class="label">Small buttons:</span>
+							<a href="#" class="btn btn-sml btn-prev flex">Previous <i class="fa-solid fa-chevron-left"></i></a>
+							<a href="#" class="btn btn-sml btn-next flex">Next <i class="fa-solid fa-chevron-right"></i></a>
+						</li>
+						<li>
+							<span class="label">Accent button:</span>
+							<a href="#" class="btn btn-accent"><i class="fa-solid fa-bag-shopping"></i> Bag</a>
+						</li>
+					</ul>
+				</section>
+			</div>
+
+			<!-- <div class="query-test">
+				This is your new media query test. It will only show up between 400px and 1000px.		
+			</div> -->
+
+		</main>
+
+		<footer class="footer">
+
+			<div class="container flex">
+			
+				<div class="copyright">
+					Copyright <a href="https://davidgeorge86.github.io/" title="David Beastall"> David Beastall </a> 2025
+				</div>
+
+				<div class="social-icons">
+					<ul class="icon-group flex">
+						<li><a href="https://davidgeorge86.github.io/"><i class="fa-brands fa-github"></i></a></li>
+						<li class="hidden"><a href="https://stackexchange.com/users/13024695/david"><i class="fa-brands fa-stack-overflow"></i></a></li>
+						<li><a href="https://www.linkedin.com/in/davidgeorge86/"><i class="fa-brands fa-linkedin-in"></i></a></li>	
+					</ul>
+				</div>
+
+			</div>
+
+		</footer>
+
+		<script src="https://cdnjs.cloudflare.com/ajax/libs/jquery/3.5.1/jquery.min.js" integrity="sha512-bLT0Qm9VnAYZDflyKcBaQ2gg0hSYNQrJ8RilYldYQ1FxQYoCLtUjuuRuZo+fjqhx/qtq/1itJ0C2ejDxltZVFg==" crossorigin="anonymous"></script>
+		<script src="https://kit.fontawesome.com/91fd46eb1d.js" crossorigin="anonymous"></script>
+		<script src="js/script.js"></script>
+
+	</body>
+</html>

@@ -1,0 +1,85 @@
+/* Extra small devices (phones, less than 768px) */
+/* No media query since this is the default in Bootstrap */
+
+
+/* SASS variables */
+
+$small: 43.75em; /* 700px */
+$medium: 43.75em; /* 700px */
+$large: 56.25em; /* 900px */
+$xlarge: 90em; /* 1440px */
+
+$mobile: $small;
+$tablet: $medium;
+$desktop: $large;
+$television: $xlarge;
+
+/* Mobile phones (768px and below) */
+@media (max-width: $mobile) { 
+	
+}
+
+/* Small devices (tablets, 768px and up) */
+@media (min-width: $tablet) { 
+
+} 	
+
+/* Medium devices (desktops, 992px and up) */
+@media (min-width: $desktop) {
+
+}
+
+
+/* Large devices (large desktops, 1200px and up) */
+@media (min-width: $television) {
+
+}
+
+
+
+/* Coder Coder Media Queries */
+
+/* 
+    Mobile: 700px, 
+    Tablet: 900px, 
+    Desktop: 1440px 
+*/
+
+
+/* Store as sass varaibles */
+$small: f.em(700); /* 43.745em or 700px */
+$medium: f.em(700); /* 43.75em or 700px */
+$large: f.em(900); /* 56.25em or 900px */
+$xlarge: f.em(1440); /* 90em or 1440px */
+
+
+
+/* test a media query */
+
+/* .query-test {
+	width: 50%;
+	height: 100px;
+	border: 1px solid var(--alpha);
+	text-align: center;
+	align-items: center;
+	display: flex;
+	justify-content: center;
+	display: none;
+	margin: 0 auto;
+} */
+
+/* Old way */
+/* @media (min-width: 400px) and (max-width: 1000px) {
+	div.query-test { background: red; }
+} */
+
+/* New way */
+/* @media (400px <= width <= 1000px) {
+
+	/* This will only show up between 400px and 1000px wide */
+/* 
+	div.query-test { 
+		background: blue;
+		display: block;
+	}
+} */

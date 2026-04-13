@@ -1,0 +1,57 @@
+:root {
+
+	/* Colours */
+
+	--background-color: #2f3c46;
+	--header-bg-color: var(--turquoise);
+	--footer-bg-color: var(--turquoise);
+	--theme-primary-color: var(--turquoise);
+
+	--white: white;
+	--black: black;
+
+	/* --turquoise: hsl(185, 82%, 49%); */
+	--turquoise: #15d2e4;
+	--shift: 0.08; /* 10% */
+	--turquoise-dark: oklch(from var(--turquoise) calc(l - var(--shift)) c h);
+	--turquoise-light: oklch(from var(--turquoise) calc(l + var(--shift)) c h);
+	--teal: hsl(191, 100%, 16%);
+
+	--yellow: yellow;
+	--orange: hsl(39, 100%, 50%);
+	--orange-40: hsl(39, 100%, 40%);
+	--brown: hsl(15, 37%, 42%);
+	--dark-brown: hsl(15, 39%, 12%);
+	--beige: hsl(36, 69%, 91%);
+
+	--mint-green: hsl(144, 100%, 69%);
+	--hot-pink: hsl(344, 97%, 59%);
+	--purple: hsl(255, 43%, 54%);
+	--lemon: yellow;
+	--lime: hsl(88, 91%, 49%);
+
+	--lightest-grey: hsl(230, 25%, 90%);
+	--light-grey: hsl(230, 25%, 80%);
+	--medium-grey: #727272;
+	--dark-grey: #3f3f3f;
+	--darkest-grey: #0a0a0a;
+	--slate: hsl(206, 20%, 24%);
+
+	--hover: var(--orange);
+	--highlight: hsla(54, 100%, 50%, 0.5);
+	--emphasis: var(--orange);
+	--accent: var(--lemon);
+	--brand: var(--turquoise);
+
+	--btn-background: var(--turquoise);
+	--btn-text: var(--darkest-grey);
+	--btn-background-hover: var(--orange);
+	--btn-text-hover: var(--lightest-grey);
+
+	--alpha: rgba(255, 255, 255, 0.1);
+	--alpha-medium: rgba(0, 0, 0, 0.2);
+	--alpha-dark: rgba(0,0,0,.4);
+	--alpha-line: 2px solid var(--alpha);
+	--turquoise-alpha: hsla(185, 83%, 49%, 0.7);
+   
+}
